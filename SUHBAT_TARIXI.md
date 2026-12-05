@@ -8,5 +8,5 @@
 - Joylandi: https://umud-xacer.github.io/umida/ (repo umud-xacer/umida, public, GitHub Pages).
 
 ## SHU YERDAN DAVOM
-- Telegram xabarnomasi: foydalanuvchi yangi bot tokenini bersa, NOTIFY.telegramToken/telegramChatId ni to'ldirib, git push qilish.
+- Telegram: ~/.umida-bridge/bridge.py (launchd uz.umud.umida-bridge) ntfy->@Jarves_umud_bot ga uzatadi; token faqat lokal config.json da. Mac o'chiq bo'lsa Telegram kelmaydi, ntfy baribir ishlaydi.
 - Mumkin bo'lgan qo'shimchalar: Umidaning rasmlari, haqiqiy qo'shiq (mp3), xat matnini o'zgartirish.
