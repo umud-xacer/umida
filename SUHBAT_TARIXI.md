@@ -10,3 +10,4 @@
 ## SHU YERDAN DAVOM
 - Telegram: ~/.umida-bridge/bridge.py (launchd uz.umud.umida-bridge) ntfy->@Jarves_umud_bot ga uzatadi; token faqat lokal config.json da. Mac o'chiq bo'lsa Telegram kelmaydi, ntfy baribir ishlaydi.
 - Mumkin bo'lgan qo'shimchalar: Umidaning rasmlari, haqiqiy qo'shiq (mp3), xat matnini o'zgartirish.
+- 2026-12-05: Har bir tugma bosilishi xabar qilinadi (xat, 6 sabab, savol, Yo'q qochishi, Ha/Yo'q, musiqa, boshidan, chiqish+vaqt). Har xabarda IP, shahar, provayder (ipwho.is → ipapi.co → ipify), qurilma, tashrif raqami. localhost'dan "🧪 SINOV" belgisi bilan keladi.
